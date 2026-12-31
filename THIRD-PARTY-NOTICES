@@ -1,0 +1,198 @@
+Third-party code in the choq binary.
+
+The licenses of the Rust crates are in THIRD-PARTY-CRATES, which is included in
+each release archive.
+
+================================================================================
+Eclipse Public License 1.0
+
+The license text is in LICENSE. The source code is available at these locations.
+
+cherry
+https://github.com/squint-cljs/cherry
+Copyright (c) Michiel Borkent
+
+squint
+https://github.com/squint-cljs/squint
+Copyright (c) Michiel Borkent
+
+edamame
+https://github.com/borkdude/edamame
+Copyright (c) Michiel Borkent
+
+SCI
+https://github.com/babashka/sci
+Copyright (c) Michiel Borkent
+
+ClojureScript
+https://github.com/clojure/clojurescript
+Copyright (c) Rich Hickey. All rights reserved.
+
+tools.reader
+https://github.com/clojure/tools.reader
+Copyright (c) Nicola Mometto, Rich Hickey & contributors.
+
+shadow-cljs
+https://github.com/thheller/shadow-cljs
+Copyright (c) Thomas Heller
+
+grenadine 0.1.6, modified by the files in patches/
+https://github.com/clojurestar/grenadine
+https://github.com/squint-cljs/choq/tree/main/patches
+
+tools.deps, tools.deps.edn and tools.gitlibs, adapted by grenadine
+https://github.com/clojure/tools.deps
+https://github.com/clojure/tools.deps.edn
+https://github.com/clojure/tools.gitlibs
+Copyright (c) Rich Hickey and contributors
+
+================================================================================
+Apache License 2.0
+
+The license text is in THIRD-PARTY-CRATES and at
+https://www.apache.org/licenses/LICENSE-2.0
+
+Closure Library
+https://github.com/google/closure-library
+Copyright The Closure Library Authors.
+
+Apache Maven, version ordering adapted by grenadine
+https://github.com/apache/maven
+
+Apache Maven
+Copyright 2001-2019 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+LLRT
+https://github.com/awslabs/llrt
+
+LLRT
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+================================================================================
+MIT License
+
+QuickJS
+https://github.com/quickjs-ng/quickjs
+Copyright (c) 2017-2025 Fabrice Bellard
+Copyright (c) 2017-2025 Charlie Gordon
+Copyright (c) 2023-2025 Ben Noordhuis
+Copyright (c) 2023-2025 Saúl Ibarra Corretgé
+
+rquickjs
+https://github.com/DelSkayn/rquickjs
+Copyright (c) 2020 Mees Delzenne
+Copyright (c) 2025 Rquickjs Contributors
+
+base64-simd, hex-simd and vsimd
+https://github.com/Nugine/simd
+Copyright (c) 2021 Nugine
+
+Brotli
+https://github.com/google/brotli
+Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
+
+readable-stream 4.7.0
+https://github.com/nodejs/readable-stream
+Copyright Node.js contributors. All rights reserved.
+Copyright Joyent, Inc. and other Node contributors. All rights reserved.
+
+string_decoder 1.3.0
+https://github.com/nodejs/string_decoder
+Copyright Node.js contributors. All rights reserved.
+Copyright Joyent, Inc. and other Node contributors. All rights reserved.
+
+events 3.3.0
+https://github.com/browserify/events
+Copyright Joyent, Inc. and other Node contributors.
+
+safe-buffer 5.2.1
+https://github.com/feross/safe-buffer
+Copyright (c) Feross Aboukhadijeh
+
+abort-controller 3.0.0
+https://github.com/mysticatea/abort-controller
+Copyright (c) 2017 Toru Nagashima
+
+event-target-shim 5.0.1
+https://github.com/mysticatea/event-target-shim
+Copyright (c) 2015 Toru Nagashima
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+Zstandard
+https://github.com/facebook/zstd
+
+BSD License
+
+For Zstandard software
+
+Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ * Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+ * Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+ * Neither the name Facebook, nor Meta, nor the names of its contributors may
+   be used to endorse or promote products derived from this software without
+   specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+================================================================================
+zlib-ng
+https://github.com/zlib-ng/zlib-ng
+
+(C) 1995-2024 Jean-loup Gailly and Mark Adler
+
+This software is provided 'as-is', without any express or implied
+warranty. In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source distribution.

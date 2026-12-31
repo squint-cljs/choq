@@ -207,3 +207,11 @@ bytecode and embeds them in the binary. The REPL compiles each input
 inside the engine and evaluates it in the same context. The node
 modules are LLRT's Rust implementations, driven by a tokio event loop.
 Startup takes about 20ms.
+
+## License
+
+Copyright (c) 2026 Michiel Borkent
+
+Distributed under the Eclipse Public License 1.0. See LICENSE.
+
+The binary contains third-party code. See THIRD-PARTY-NOTICES.

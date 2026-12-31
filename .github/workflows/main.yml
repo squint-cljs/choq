@@ -6,7 +6,29 @@ on:
     branches: [main]
 
 jobs:
+  crate-licenses:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install cargo-about
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-about@0.9.3
+
+      - name: Generate THIRD-PARTY-CRATES
+        run: cargo about generate --locked --fail about.hbs -o THIRD-PARTY-CRATES
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: crate-licenses
+          path: THIRD-PARTY-CRATES
+
   build:
+    needs: crate-licenses
     strategy:
       matrix:
         include:
@@ -67,15 +89,20 @@ jobs:
         run: |
           ./target/release/choq test/run_tests.cljs
 
+      - name: Download THIRD-PARTY-CRATES
+        uses: actions/download-artifact@v4
+        with:
+          name: crate-licenses
+
       - name: Package binary (unix)
         if: matrix.platform != 'windows'
         shell: bash
-        run: tar czf choq-$VERSION-${{ matrix.platform }}-${{ matrix.arch }}.tar.gz -C target/release choq
+        run: tar czf choq-$VERSION-${{ matrix.platform }}-${{ matrix.arch }}.tar.gz LICENSE THIRD-PARTY-NOTICES THIRD-PARTY-CRATES -C target/release choq
 
       - name: Package binary (windows)
         if: matrix.platform == 'windows'
         shell: bash
-        run: 7z a choq-$VERSION-${{ matrix.platform }}-${{ matrix.arch }}.zip ./target/release/choq.exe
+        run: 7z a choq-$VERSION-${{ matrix.platform }}-${{ matrix.arch }}.zip ./target/release/choq.exe LICENSE THIRD-PARTY-NOTICES THIRD-PARTY-CRATES
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

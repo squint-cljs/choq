@@ -2,6 +2,7 @@
 name = "choq"
 version = "0.0.1"
 edition = "2024"
+license = "EPL-1.0"
 
 [dependencies]
 bytes = "1"

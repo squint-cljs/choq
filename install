@@ -107,7 +107,7 @@ mkdir -p "$download_dir" && (
         >&2 echo "Download failed. The dev release may be republishing, retry in a few minutes."
         exit 1
     fi
-    $util "$filename"
+    $util "$filename" "$binary"
     rm -f "$filename"
 )
 

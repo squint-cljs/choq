@@ -1,5 +1,6 @@
 {
   "private": true,
+  "license": "EPL-1.0",
   "dependencies": {
     "cherry-cljs": "0.6.38"
   }
